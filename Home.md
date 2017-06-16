@@ -6,6 +6,10 @@ We're planning on using a DHT table and TOR.
 New users join by invitation from inside users, this may happen in form of QR
 code or URL.
 
+After a user has joined the network it should interleave deeply with it by
+downloading a list of peers. This mechanism should avoid the need of another
+invitation
+
 The main purpose of the network is distributing rare pepes throughout the
 internet in order to make them censor resistant.
 
