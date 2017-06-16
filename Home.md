@@ -61,7 +61,7 @@ Every pepe should have metadata:
 - Rareness
 - Dynamic tags
 
-Spam protection and metadata falsification must be prevented.
+Spam and metadata falsification must be prevented.
 
 ----
 The specification may be altered in the future
