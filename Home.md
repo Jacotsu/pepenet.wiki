@@ -37,7 +37,7 @@ a well adjusted *rareness* function should allow the **best** to suppress any
 cancerous content.
 
 The user interface should be exposed as a web page provided by a local or
-remotely owned server. Please refrain from creating from creating *pepenet hubs*
+remotely owned server. Please refrain from creating *pepenet hubs*
 which allow to access the network without hosting it. If enough users adopt this
 behaviour the network will eventually collapse.
 
