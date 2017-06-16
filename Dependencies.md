@@ -13,5 +13,6 @@ stem is simply a python module which allows us to control the Tor software from
 python
 
 ## kad.py
-kad.py is a DHT implementation in python3, it's based on kademlia.
+[kad.py](https://github.com/dakk/kad.py) is a DHT implementation in python3,
+it's based on kademlia.
 
