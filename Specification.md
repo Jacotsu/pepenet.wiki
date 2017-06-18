@@ -88,7 +88,9 @@ Cases:
 * `dt < threshold && x < a`: **Novel** pepe
 
 ## Normieness scale
+
 Absolute cancer < Pop < Spammed < Normified < Outdated < Novel < Artifact <
 Rare
+
 ----
 The specification may be altered in the future
